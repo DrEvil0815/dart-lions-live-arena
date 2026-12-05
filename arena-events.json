@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-05T17:40:55.632092+00:00",
+  "updated_at": "2026-12-05T23:44:29.545128+00:00",
   "source": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque",
   "events": [
-    {
-      "title": "4. Bezirksliga H DJK \\\"Creek Steelers\\\" Wimmelbach IV vs Dart Lions Gräfenberg III (19)",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "type": "termin",
-      "poster": null,
-      "url": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque"
-    },
     {
       "title": "Aufbau Weihnachtsspezial",
       "date": "2026-12-11",
@@ -47,6 +39,14 @@
       "title": "Abbau Weihnachtsspezial",
       "date": "2026-12-13",
       "time": "09:00",
+      "type": "termin",
+      "poster": null,
+      "url": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque"
+    },
+    {
+      "title": "SpVgg Reuth e.V. – Dart Lions Gräfenberg II",
+      "date": "2026-12-19",
+      "time": "18:00",
       "type": "termin",
       "poster": null,
       "url": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque"

@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-13T08:03:04.150413+00:00",
+  "updated_at": "2026-12-13T23:58:19.428356+00:00",
   "source": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque",
   "events": [
-    {
-      "title": "Abbau Weihnachtsspezial",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "type": "termin",
-      "poster": null,
-      "url": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque"
-    },
     {
       "title": "SpVgg Reuth e.V. – Dart Lions Gräfenberg II",
       "date": "2026-12-19",
@@ -47,6 +39,14 @@
       "title": "1. Gräfenberg Darts Open (Herren-, Damen-, Kids-Einzel)",
       "date": "2027-01-10",
       "time": "10:00",
+      "type": "termin",
+      "poster": null,
+      "url": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque"
+    },
+    {
+      "title": "Competition",
+      "date": "2027-01-15",
+      "time": "18:00",
       "type": "termin",
       "poster": null,
       "url": "https://www.dart-lions.de/klub/dart-lions-tsv-09-graefenberg/sider/dart-lions-tsv-09-grafenberg-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-integer-sed-semper-sapien-a-faucibus-mauris-mauris-orci-mi-auctor-nec-urna-ac-venenatis-commodo-velit-sed-ultricies-justo-ultrices-suscipit-pellentesque"
